@@ -9,7 +9,7 @@ FormAI Walkthroughs is not an app. It is the public home of two things that go w
 | Item | State |
 |---|---|
 | `NOTICE.md` | Current: one section per walkthrough video, from FormAT to FormWeb, plus FormDeck and the "Not stock" list |
-| The shared FormDeck deck | Current: 31 slides, 26 media files in the package; its metadata names FormDeck v0.20.0 as the app that made it, and the video was filmed with FormDeck v0.38.1 |
+| The shared FormDeck deck | Current: 31 slides, 25 media files in the package; its metadata names FormDeck v0.20.0 as the app that made it, and the video was filmed with FormDeck v0.38.1 |
 | Videos for apps added after the last round | **Not covered here**: a video with no section in `NOTICE.md` has no credits yet |
 | Checks | **None**: the repository has no CI; the `wiki` workflow only publishes this wiki |
 

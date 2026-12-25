@@ -394,6 +394,13 @@ FormDeck is filmed live from source (https://github.com/nodemode-dev/formdeck, v
 
 Other companies' names and icons (YouTube, TikTok, Instagram, Duolingo, Disney+) appear inside Grogo's own app screen on slide 10. They belong to their owners and are shown only as part of that screen. No affiliation or endorsement is implied.
 
+#### From the Grogo app's store listings
+
+| Item | Author or owner | Source | Licence | Where used |
+| --- | --- | --- | --- | --- |
+| Four app screenshots | Grogo | The Grogo app's listing on Apple's App Store | Grogo's own material | Slide 27 |
+| Two app screenshots | Grogo | The Grogo app's listings on Apple's App Store and Google Play | Grogo's own material | Slide 28 |
+
 #### FormDeck's own
 
 | Item | Author or owner | Source | Licence | Where used |
